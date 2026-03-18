@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0a0a0f;
+  color: #e2e2e8;
+}
+
+#root {
+  min-height: 100svh;
+}
