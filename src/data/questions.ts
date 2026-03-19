@@ -142,7 +142,19 @@ export const questions: Question[] = [
   },
   {
     id: 14,
+    question: "Your biggest rival just signed a great player. Your move?",
+    subtitle: "Keep your enemies closer",
+    answers: [
+      { text: "Buy him from them next year. If you can't beat them, buy their whole squad.", weights: { ego: 3, shithousery: 3 } },
+      { text: "Outspend them 10x and sign someone even better from South America", weights: { money: 3, ego: 2 } },
+      { text: "Start a petition claiming it violates FFP, flood Reddit with 'evidence'", weights: { delusion: 3, chaos: 1 } },
+      { text: "Honestly? Good for them. Competition makes football better.", weights: { loyalty: 2, shithousery: -2 } },
+    ],
+  },
+  {
+    id: 15,
     question: "Pick the most attractive quality in a football club:",
+
     answers: [
       { text: "A trophy cabinet so big it needs its own museum", weights: { ego: 3, money: 1 } },
       { text: "A fanbase so loyal they'd tattoo the badge on their face", weights: { loyalty: 3, shithousery: 1 } },
@@ -151,13 +163,13 @@ export const questions: Question[] = [
     ],
   },
   {
-    id: 15,
+    id: 16,
     question: "Final question: what does football mean to you, really?",
     subtitle: "Be honest. No one's watching.",
     answers: [
       { text: "It's the only socially acceptable way to have a public meltdown every weekend", weights: { chaos: 2, loyalty: 2 } },
       { text: "It's a global soap opera and the ball is just a prop", weights: { chaos: 3, ego: 1 } },
-      { text: "Winning. Everything else is noise.", weights: { ego: 3, money: 1 } },
+      { text: "Winning. Everything else is noise. You don't need money, just dominance.", weights: { ego: 3, shithousery: 1 } },
       { text: "It's about belonging to something bigger, even when it hurts", weights: { loyalty: 3, delusion: 1 } },
     ],
   },

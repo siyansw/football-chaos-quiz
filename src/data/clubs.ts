@@ -161,7 +161,7 @@ export const clubs: Club[] = [
     emoji: '🇩🇪',
     badge: '🔴⚪',
     color: '#DC052D',
-    profile: { chaos: 1, money: 1, loyalty: 1, ego: 3, shithousery: 2, delusion: 0 },
+    profile: { chaos: 2, money: 0, loyalty: 1, ego: 3, shithousery: 3, delusion: 0 },
     tagline: 'FC Hollywood',
     description: "You want to dominate. Not just win — DOMINATE. Buy your rivals' best players, win the league by March, then complain the league isn't competitive enough.",
     gossip: [
